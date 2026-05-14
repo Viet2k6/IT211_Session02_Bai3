@@ -1,0 +1,5 @@
+HTTP Status Codes đóng vai trò quan trọng trong việc xây dựng một REST API vững chắc vì chúng giúp client biết được kết quả của request là thành công hay thất bại. Ví dụ, mã 200 OK cho biết yêu cầu thành công, 201 CREATED cho biết tạo dữ liệu thành công, còn 404 NOT_FOUND cho biết tài nguyên không tồn tại. Nhờ đó client có thể xử lý dữ liệu và lỗi một cách chính xác.
+
+Nếu API trả về null thay vì ResponseEntity với HttpStatus.NOT_FOUND, client sẽ khó xác định nguyên nhân lỗi. Client có thể không biết dữ liệu không tồn tại hay server gặp sự cố, dẫn đến việc xử lý lỗi không rõ ràng và thiếu ổn định.
+
+Jackson Dataformat XML là thư viện cần thiết để Spring Boot chuyển đổi dữ liệu Java Object sang định dạng XML và ngược lại. Thư viện này hỗ trợ Content Negotiation, cho phép API trả về JSON hoặc XML tùy theo header Accept mà client gửi lên. Nếu không có thư viện này, Spring Boot chỉ có thể xử lý JSON và sẽ không trả dữ liệu XML được.
